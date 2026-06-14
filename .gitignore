@@ -1,0 +1,43 @@
+# IntelliJ / Android Studio
+*.iml
+.idea/
+!.idea/codeStyles
+!.idea/inspectionProfiles
+
+# Gradle
+.gradle/
+
+# Local configuration
+local.properties
+
+# Build outputs
+build/
+*/build/
+
+# Android Studio captures
+captures/
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# MacOS
+.DS_Store
+
+# Kotlin
+.kotlin/
+
+# Log files
+*.log
+
+# Generated APKs / Bundles
+*.apk
+*.aab
+
+# Keystores (não versionar)
+*.jks
+*.keystore
+
+# Temporary files
+*.tmp
+*.swp
